@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830726981704",
+    "project_id": "parent-b5600",
+    "storage_bucket": "parent-b5600.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830726981704:android:9a803cce7407f91a34707d",
+        "android_client_info": {
+          "package_name": "com.vedanshis.sotg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlkNk6DK-w7vzaftCv5d78hMDUxb5UwBk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

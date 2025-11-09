@@ -1,0 +1,115 @@
+name: schoolotg_parent
+description: A new Flutter project.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  bloc: ^8.1.4
+  firebase_core: ^3.8.1
+  firebase_database: ^11.2.0
+  firebase_messaging: ^15.1.6
+  firebase_storage: ^12.3.7
+  flutter:
+    sdk: flutter
+  # flutter_barcode_scanner: ^2.0.0
+  flutter_bloc: ^8.1.5
+  flutter_local_notifications: ^18.0.1
+  flutter_localizations:
+    sdk: flutter
+  get: ^4.6.6
+  http: ^1.1.0
+  image_picker: ^1.1.0
+  json_annotation: ^4.9.0
+  permission_handler: ^11.2.0
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.2
+  table_calendar: ^3.0.9
+  url_launcher: ^6.3.0
+  webview_flutter_wkwebview: ^3.15.0
+  webview_flutter: ^4.9.0
+  webview_flutter_android: ^4.1.0
+  # cc_avenue: ^1.0.3
+  floor: ^1.5.0
+  floor_annotation: ^1.5.0
+  floor_generator: ^1.5.0
+  build_runner: ^2.4.13
+  path_provider: ^2.1.4
+  connectivity_plus: ^6.1.0
+  intl: ^0.20.2
+  flutter_cached_pdfview: ^0.4.3
+  video_player: ^2.9.2
+  chewie: ^1.10.0
+  flutter_cache_manager: ^3.4.1
+  barcode_scan2: ^4.5.0
+  cached_network_image: ^3.4.1
+  galleryimage: ^2.0.1
+  open_filex: ^4.7.0
+  audioplayers: ^5.2.1
+  # flutter_webrtc: ^0.14.1
+  collection: ^1.18.0
+  # collection: ^1.19.1
+  flutter_webrtc: ^0.9.47+hotfix.2
+  flutter_background: ^1.3.0+1
+  equatable: ^2.0.7
+ 
+  
+
+
+ 
+
+
+dev_dependencies:
+  # flutter_test:
+    # sdk: flutter
+  flutter_lints: ^5.0.0
+  json_serializable: ^6.8.0
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icons/sotg_schoolapp_icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+  
+  fonts:
+    - family: Arial
+      fonts:
+        - asset: assets/fonts/arial_0.ttf
+          weight: 400
+        - asset: assets/fonts/arialbd.ttf
+          weight: 700
+    - family: Calibri
+      fonts:
+        - asset: assets/fonts/calibri.ttf
+          weight: 400
+        - asset: assets/fonts/calibrib.ttf
+          weight: 700
+    - family: Ebrima
+      fonts:
+        - asset: assets/fonts/ebrima.ttf
+          weight: 400
+    - family: GIL
+      fonts:
+        - asset: assets/fonts/GIL____.TTF
+          weight: 400
+    - family: Majalla
+      fonts:
+        - asset: assets/fonts/majalla.ttf
+          weight: 400
+    - family: SegoeUISL
+      fonts:
+        - asset: assets/fonts/SEGOEUISL.TTF
+          weight: 400
+    - family: Seguisli
+      fonts:
+        - asset: assets/fonts/seguisli.ttf
+          weight: 400
+  
+

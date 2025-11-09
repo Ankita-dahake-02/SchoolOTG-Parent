@@ -1,0 +1,99 @@
+### Initiate Registration
+POST http://sotgapi.vedanshis.com:15100/api/users/checkinputs-and-send-otp
+Content-Type: application/json
+
+{
+   "mobile": "8888888888",
+    "sotgCode": "",
+    "sotgCodeType": 1
+}
+
+### Verify Otp
+POST http://sotgapi.vedanshis.com:15100/api/sms/verifyotp/8888888888
+Content-Type: application/json
+
+{
+  "otp": 180303
+}
+
+### Resend otp
+POST http://sotgapi.vedanshis.com:15100/api/sms/otp/${8888888888}
+Content-Type: application/json
+
+### Register
+POST http://sotgapi.vedanshis.com:15100/api/users/complete-registration 
+Content-Type: application/json
+
+{
+  "managedUserVM": {
+    "activated": true,
+    "authorities": [
+      ""
+    ],
+    "createdDate": "2024-01-19T11:20:37.045Z",
+    "email": "j@gmail.com",
+    "firstName": "fjf",
+    "lastName": "zczxc",
+    "login": "8888888888",
+    "password": "test"
+  },
+  "mobileOsType": "Android",
+  "modelNo": "8888888888",
+  "otp": "483280",
+  "roleType": 1
+}
+
+
+### Login
+POST http://sotgapi.vedanshis.com:15100/api/authenticate
+Content-Type: application/json
+
+{
+  "username": "7651835796",
+  "password": "test",
+  "rememberMe": true
+}
+
+
+### Reset Password
+POST http://sotgapi.vedanshis.com:15100/api/account/mobile_reset_password/init
+Content-Type: application/json
+
+{
+  "mobileNo": "1234567890",
+  "resetKey": ,
+	"newPassword": "test"
+}
+
+
+### Change Password
+POST http://sotgapi.vedanshis.com:15100/api/account/change-password
+Content-Type: application/json
+
+{
+  "currentPassword": "test",
+  "newPassword": "test123"
+}
+
+
+### Add child 
+POST http://sotgapi.vedanshis.com:15100/api/end-user-to-students/enroll
+Content-Type: application/json
+Authorization: Bearer 
+{
+  "createdBy": 0,
+  "createdOn": "2024-02-05T06:19:24.073Z",
+  "id": 0,
+  "isCCTVViewAllowed": true,
+  "isOnlinePaymentAllowed": true,
+  "isVehicleTrackingAllowed": true,
+  "parentId": 2187,
+  "relation": "PARENT",
+  "sotgStudentCode": "IN5001001000001",
+  "status": "ACTIVE",
+  "studentId": 0,
+  "verificationStatus": "PENDING"
+}
+
+### Remove Child
+DELETE http://sotgapi.vedanshis.com:15100/services/sotgrest/api/end-user-to-students/${id}
